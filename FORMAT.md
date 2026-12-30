@@ -53,13 +53,16 @@ Jambiya comes out 0.12 x 0.35 x 0.02 m, a real dagger, index max = corners-1.
 `moves.bin` — raw: header `{clips:[{n, f, d, o, s, v, c}…]}` (15 clips, name,
 frames, duration, offset, speed, …), then one plain `int16` array.
 
-`hero.bin` — **coded**, and only partly verified. Header 6 164 bytes:
-`joints {n:65, parents, rest}`, `corners 12 851`, `lists` = three LOD entries of
-four counts (`58038+26079+14625 = 98 742` indices), `ring`, `hem`, `wet`.
-Positions and uv are zig-zag + delta coded (verified: the chunk lengths add up
-exactly), and at /16000 the figure is 3.8 m tall while /32000 gives 1.9 m, so
-the runtime scale is unsettled. The index streams did not validate, so
-`hero.bin` is documented but **not exported**.
+`hero.bin` — **UNVERIFIED. Do not treat this section as tested.** Header
+6 164 bytes: `joints {n:65, parents, rest}`, `corners 12 851`, `lists` = three
+LOD entries of four counts (`58038+26079+14625 = 98 742` indices), `ring`,
+`hem`, `wet`. Only two things about the payload are measured: it is coded
+(zig-zag + delta, not raw arrays), and the chunk lengths add up exactly. The
+rest is inference. At /16000 the figure is 3.8 m tall, at /32000 it is 1.9 m,
+so the runtime scale is unsettled, and the index streams did not validate at
+all (the frontier decode runs negative). `hero.bin` is therefore documented
+from the header only and **not exported**. Nothing in this folder depends on
+it.
 
 ## 2. Container family 2 — raw, no schema
 
@@ -179,3 +182,7 @@ far LOD has no wheel template: its wheels are baked into `farhalf`/`far`.
   be applied later.
 * **Glass transparency and the brake-light glow** are shader flags, not
   material values in the file.
+* **`hero.bin`, the character body.** The container is understood and its
+  header is measured, but its index streams were never decoded successfully,
+  so it is the one part of this document that is not backed by a working
+  decoder. See the warning in §1.
