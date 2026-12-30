@@ -1,0 +1,338 @@
+{
+ "vehicles": {
+  "desert": {
+   "verts": 7458,
+   "tris": 7486,
+   "bytes": 704028,
+   "groups": [
+    "half",
+    "body",
+    "door",
+    "glass",
+    "pane",
+    "stop",
+    "back",
+    "wheel"
+   ]
+  },
+  "hilux": {
+   "verts": 6010,
+   "tris": 6338,
+   "bytes": 590432,
+   "groups": [
+    "half",
+    "body",
+    "door",
+    "glass",
+    "pane",
+    "stop",
+    "back",
+    "wheel"
+   ]
+  },
+  "highland": {
+   "verts": 8563,
+   "tris": 8757,
+   "bytes": 777400,
+   "groups": [
+    "half",
+    "body",
+    "door",
+    "glass",
+    "pane",
+    "stop",
+    "back",
+    "wheel"
+   ]
+  },
+  "trail": {
+   "verts": 9200,
+   "tris": 9570,
+   "bytes": 833260,
+   "groups": [
+    "half",
+    "body",
+    "door",
+    "glass",
+    "pane",
+    "stop",
+    "back",
+    "wheel"
+   ]
+  },
+  "habba": {
+   "verts": 7965,
+   "tris": 8584,
+   "bytes": 717932,
+   "groups": [
+    "half",
+    "body",
+    "door",
+    "glass",
+    "pane",
+    "stop",
+    "back",
+    "wheel"
+   ]
+  },
+  "shas": {
+   "verts": 7232,
+   "tris": 7406,
+   "bytes": 686632,
+   "groups": [
+    "half",
+    "body",
+    "door",
+    "glass",
+    "pane",
+    "stop",
+    "back",
+    "wheel"
+   ]
+  },
+  "dabbab": {
+   "verts": 6912,
+   "tris": 6846,
+   "bytes": 648624,
+   "groups": [
+    "half",
+    "body",
+    "door",
+    "glass",
+    "pane",
+    "stop",
+    "back",
+    "wheel"
+   ]
+  },
+  "hiace": {
+   "verts": 6893,
+   "tris": 7283,
+   "bytes": 658972,
+   "groups": [
+    "half",
+    "body",
+    "door",
+    "glass",
+    "pane",
+    "stop",
+    "back",
+    "wheel"
+   ]
+  },
+  "truck": {
+   "verts": 8388,
+   "tris": 9475,
+   "bytes": 760936,
+   "groups": [
+    "half",
+    "body",
+    "door",
+    "glass",
+    "pane",
+    "stop",
+    "back",
+    "wheel",
+    "wheel2"
+   ]
+  },
+  "tanker": {
+   "verts": 8998,
+   "tris": 10275,
+   "bytes": 815668,
+   "groups": [
+    "half",
+    "body",
+    "door",
+    "glass",
+    "pane",
+    "stop",
+    "back",
+    "wheel",
+    "wheel2"
+   ]
+  },
+  "saloon": {
+   "verts": 7318,
+   "tris": 7295,
+   "bytes": 674472,
+   "groups": [
+    "half",
+    "body",
+    "door",
+    "glass",
+    "pane",
+    "stop",
+    "back",
+    "sign",
+    "wheel"
+   ]
+  },
+  "cyber": {
+   "verts": 5042,
+   "tris": 4716,
+   "bytes": 511540,
+   "groups": [
+    "half",
+    "body",
+    "door",
+    "glass",
+    "pane",
+    "stop",
+    "back",
+    "wheel"
+   ]
+  },
+  "moto": {
+   "verts": 17829,
+   "tris": 8044,
+   "bytes": 710308,
+   "groups": [
+    "bag",
+    "bars",
+    "body",
+    "stop",
+    "wheel"
+   ]
+  },
+  "cycle": {
+   "verts": 8594,
+   "tris": 4108,
+   "bytes": 372400,
+   "groups": [
+    "body",
+    "bars",
+    "crank",
+    "pedal",
+    "wheel"
+   ]
+  }
+ },
+ "vehicles-far": {
+  "desert": {
+   "verts": 2646,
+   "tris": 1377,
+   "bytes": 212352,
+   "groups": [
+    "farhalf",
+    "far"
+   ]
+  },
+  "hilux": {
+   "verts": 2572,
+   "tris": 1479,
+   "bytes": 204436,
+   "groups": [
+    "farhalf",
+    "far"
+   ]
+  },
+  "highland": {
+   "verts": 2678,
+   "tris": 1370,
+   "bytes": 214016,
+   "groups": [
+    "farhalf",
+    "far"
+   ]
+  },
+  "trail": {
+   "verts": 2720,
+   "tris": 1338,
+   "bytes": 214184,
+   "groups": [
+    "farhalf",
+    "far"
+   ]
+  },
+  "habba": {
+   "verts": 2537,
+   "tris": 1321,
+   "bytes": 199520,
+   "groups": [
+    "farhalf",
+    "far"
+   ]
+  },
+  "shas": {
+   "verts": 2447,
+   "tris": 1240,
+   "bytes": 188352,
+   "groups": [
+    "farhalf",
+    "far"
+   ]
+  },
+  "dabbab": {
+   "verts": 2538,
+   "tris": 1365,
+   "bytes": 201768,
+   "groups": [
+    "farhalf",
+    "far"
+   ]
+  },
+  "hiace": {
+   "verts": 2480,
+   "tris": 1467,
+   "bytes": 203596,
+   "groups": [
+    "farhalf",
+    "far"
+   ]
+  },
+  "truck": {
+   "verts": 2802,
+   "tris": 1452,
+   "bytes": 223456,
+   "groups": [
+    "farhalf",
+    "far"
+   ]
+  },
+  "tanker": {
+   "verts": 3063,
+   "tris": 1584,
+   "bytes": 237432,
+   "groups": [
+    "farhalf",
+    "far"
+   ]
+  },
+  "saloon": {
+   "verts": 2727,
+   "tris": 1495,
+   "bytes": 209084,
+   "groups": [
+    "farhalf",
+    "far",
+    "farsign"
+   ]
+  },
+  "cyber": {
+   "verts": 2486,
+   "tris": 1430,
+   "bytes": 208256,
+   "groups": [
+    "farhalf",
+    "far"
+   ]
+  },
+  "moto": {
+   "verts": 5304,
+   "tris": 2263,
+   "bytes": 231272,
+   "groups": [
+    "far"
+   ]
+  },
+  "cycle": {
+   "verts": 1357,
+   "tris": 618,
+   "bytes": 62368,
+   "groups": [
+    "far"
+   ]
+  }
+ }
+}
